@@ -47,6 +47,14 @@
         "-y", 
         "@r-huijts/ethics-vibe-check"
         ]
+    },
+    "pyrimid": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://pyrimid.ai/api/mcp"
+      ]
     }
   }
 }
