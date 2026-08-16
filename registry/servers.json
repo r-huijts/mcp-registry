@@ -47,6 +47,16 @@
         "-y", 
         "@r-huijts/ethics-vibe-check"
         ]
+    },
+    "palisade-dmarc-agent": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@palisadeemail/mcp"
+      ],
+      "env": {
+        "PALISADE_API_KEY": "your_palisade_api_key_here"
+      }
     }
   }
 }
